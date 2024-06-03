@@ -2,9 +2,9 @@
 
 
 ## **Summary**
-- DevOps 및 소프트웨어 엔지니어 경험을 바탕으로 AWS, K8s, Terraform을 활용한 클라우드 인프라 및 CI/CD 파이프라인 구축에 능숙합니다.
+- 데브옵스 및 소프트웨어 엔지니어 경험을 바탕으로 AWS, K8s, Terraform을 활용한 클라우드 인프라 및 CI/CD 파이프라인 구축 경험이 있습니다.
 - 시스템 안정성 및 성능 최적화에 중점을 두고 **서비스 다운타임을 90% 감소**시겼던 경험이 있습니다.
-- **적극적으로 나서서 성장을 추구합니다.** 첫 회사에서 자발적으로 Frontend -> DevOps -> Backend 순으로 업무 Scope를 확장시켰습니다.
+- **적극적으로 나서서 성장을 추구합니다.** 첫 회사에서 자발적으로 프론트엔드 -> 데브옵스 -> 백엔드 순으로 업무 스코프를 확장시켰습니다.
 - 펜션의 CCTV 녹화, 개인랩 생성 등 일상생활에 자동화를 더해가고 있습니다.
 - 어렸을 때 5년간 미국에서 생활하며 **한국어와 영어 모두에 능통**합니다.
 
@@ -21,7 +21,7 @@
 ### **(주)피키** (마포구, 서울특별시)
 **Software Engineer Intern, Dev Team** 2022.03 - 2022.09
 - 프론트엔드 -> 데브옵스 -> 백엔드 순으로 업무 확장
-- Monolith 백엔드를 Microservice로 분리하여 EC2에서 AWS ECS + Fargate로 이전, 다운타임 하루 약 1시간에서 5분으로 **90% 감소**
+- 모놀리식 백엔드를 마이크로서비스로 분리하여 EC2에서 AWS ECS + Fargate로 이전, 다운타임 하루 약 1시간에서 5분으로 **90% 감소**
 - CI/CD 파이프라인 구성 및 인프라 관리 (GitHub Actions, Terraform)
 - 신규 인플루언서 플랫폼 웹앱 개발 및 배포 (Next.js, FastAPI)
 - Next.js 웹앱 유지보수 및 신규 컴포넌트 개발
@@ -38,7 +38,7 @@
 ### **Poppin'** (대학교 졸업작품) 2023.06 - 2024.04
 **인구밀도와 트렌드 장소를 하이라이트하는 인터랙티브 지도 서비스**
 - CI/CD (Github Actions), 인프라 구축 및 관리
-- ArgoCD로 클러스터 GitOps 구현
+- ArgoCD로 클러스터 GitOps 시스템 구축
 - k8s 클러스터 위에 OpenTelemetry 기반 모니터링 스택 (Grafana, Prometheus, Tempo, Loki) 구축
 - 별도 DNS 서버 구축으로 유플러스 공유기의 NAT 헤어핀 미지원 이슈 해결 [(블로그)](https://velog.io/@yhc0818/%EA%B0%80%EB%82%B4%EC%88%98%EA%B3%B5%EC%97%85-%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0-%ED%97%A4%EC%96%B4%ED%95%80-NAT-%EC%9D%B4%EC%8A%88-%ED%95%B4%EA%B2%B0)
 
@@ -50,12 +50,6 @@
 ### **PeopleSpace 연수** (Irvine, CA) 2023.12 - 2024.02
 - Invoice 문서를 OCR 프로세싱 후 사내 ERP에 업로드하는 배치 개발
 - Google OCR API를 활용하여 추가하였으나, 문서의 기밀성을 위해 퍼블릭 네트워크를 거치지 않는 아이폰 내부 OCR API으로 교체
-
-
-### **CCTV System** 2023.01 - 2023.02
-**펜션에서 사용하는 RTSP 기반 CCTV를 녹화하는 시스템 개발** [(Github)](https://github.com/YanyChoi/cctv-system) [(블로그)](https://velog.io/@yhc0818/series/%ED%8E%9C%EC%85%98)
-- Python 및 OpenCV를 활용한 CCTV 시스템 개발
-- h264로 압축된 고화질 프레임 제공 및 RTSP 스트리밍
 
 <br />
 
