@@ -1,0 +1,213 @@
+%-------------------------
+% Resume in Latex
+% Author : Harshibar
+% Based off of: https://github.com/jakeryang/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+% only for pdflatex
+% \input{glyphtounicode}
+
+% NOTE: fontawesome5 crashes tectonic's XeTeX on this machine (SIGABRT while
+% shaping the FA OTF); using marvosym symbols in the heading instead.
+% \usepackage{fontawesome5}
+
+% fixed width
+\usepackage[scale=0.90,lf]{FiraMono}
+
+% light-grey
+\definecolor{light-grey}{gray}{0.83}
+\definecolor{dark-grey}{gray}{0.3}
+\definecolor{text-grey}{gray}{.08}
+
+\DeclareRobustCommand{\ebseries}{\fontseries{eb}\selectfont}
+\DeclareTextFontCommand{\texteb}{\ebseries}
+
+% custom underilne
+\usepackage{contour}
+\usepackage[normalem]{ulem}
+\renewcommand{\ULdepth}{1.8pt}
+\contourlength{0.8pt}
+\newcommand{\myuline}[1]{%
+  \uline{\phantom{#1}}%
+  \llap{\contour{white}{#1}}%
+}
+
+
+% custom font: helvetica-style
+\usepackage{tgheros}
+\renewcommand*\familydefault{\sfdefault}
+%% Only if the base font of the document is to be sans serif
+\usepackage[T1]{fontenc}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{0in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.15in}
+
+\urlstyle{same}
+
+% slightly open up overall line height
+\linespread{1.06}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% sans serif sections
+\titleformat {\section}{
+    \bfseries \vspace{2pt} \raggedright \large % header section
+}{}{0em}{}[\color{light-grey} {\titlerule[2pt]} \vspace{-4pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{0pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & {\color{dark-grey}\small #2}\vspace{1pt}\\ % top row of resume entry
+      \textit{#3} & {\color{dark-grey} \small #4}\\ % second row of resume entry
+    \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      #1 & {\color{dark-grey}\small #2} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+% nested bullet lists
+\setlist[itemize,2]{topsep=3pt, itemsep=2pt, parsep=1pt, partopsep=0pt}
+
+% CHANGED default leftmargin  0.15 in
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{0pt}}
+
+\color{text-grey}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge Yany Choi} \\ \vspace{5pt}
+    \small \Mobilefone\ \texttt{(+82) 10-9465-9818} \hspace{1pt} $|$
+    \hspace{1pt} \Letter\ \texttt{yhc000818@gmail.com} \hspace{1pt} $|$
+    \hspace{1pt} \texttt{\href{https://github.com/YanyChoi}{\myuline{github.com/YanyChoi}}} \hspace{1pt} $|$
+    \hspace{1pt} \texttt{\href{https://linkedin.com/in/yany-choi}{\myuline{in/yany-choi}}} \hspace{1pt} $|$
+    \hspace{1pt} \texttt{Seoul, KR}
+    \\ \vspace{-3pt}
+\end{center}
+
+%-----------EXPERIENCE-----------
+\section{EXPERIENCE}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Karrot (Daangn)}{Jun. 2025 -- Present}
+      {Site Reliability Engineer, SRE Team}{Seoul, South Korea}
+      \resumeItemListStart
+        \resumeItem{Built a \textbf{service-wide maintenance-mode tool} automating regional traffic blocking --- \textbf{cut block activation time from $\sim$30 to 5 minutes (83\%)}; used across \textbf{4 regions} for semiannual DB upgrades and a full-region decommission}
+        \resumeItem{Implemented \textbf{AWS CloudHSM} (Active/Standby with KMS) to harden JWT signing-key access control --- at \textbf{65M signing requests/day}, \textbf{$\sim$\$80,000/year cheaper} than KMS-only; load-tested and now running in production}
+        \resumeItem{Built \textbf{self-service cloud-resource APIs and console UI} on the internal platform: S3 object management with protection/CDN rules, IAM managed-role provisioning, DynamoDB/KMS tooling}
+        \resumeItem{Extended an internal \textbf{eBPF} DaemonSet for L3 traffic metrics (TCP tracking, zone/provider labels, recording rules), enabling \textbf{cross-AZ traffic-cost visibility}}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Karrot Pay (Daangn Pay)}{Jul. 2024 -- Jun. 2025}
+      {Site Reliability Engineer, SRE Team (fintech subsidiary; transferred to Karrot)}{Seoul, South Korea}
+      \resumeItemListStart
+        \resumeItem{\textbf{Cut compute costs by \$10,000/month ($\sim$12\% of the AWS bill)} with Karpenter and HPA across EKS workloads; published the lessons learned as an \href{https://medium.com/daangn/karpenter-\%ED\%8A\%B8\%EB\%9F\%AC\%EB\%B8\%94\%EC\%8A\%88\%ED\%8C\%85-\%EB\%B9\%84\%EC\%9A\%A9\%EA\%B3\%BC-\%EC\%95\%88\%EC\%A0\%95\%EC\%84\%B1-\%EB\%91\%90\%EB\%A7\%88\%EB\%A6\%AC-\%ED\%86\%A0\%EB\%81\%BC-\%EC\%9E\%A1\%EA\%B8\%B0-ce8bd45ec8f2}{\myuline{engineering blog post}}}
+        \resumeItem{\textbf{Achieved zero-downtime Istio upgrades} by moving to canary-based rollouts; enriched mesh metrics with AttributeGen and custom EnvoyFilters}
+        \resumeItem{Built a zone-aware, HA metrics pipeline with \textbf{Mimir} for long-term TSDB storage --- pinned the remote-write path zone-local, \textbf{cutting metrics data-transfer costs by 20\%}}
+        \resumeItem{\textbf{Redesigned the AWS network architecture}: centralized per-service VPCs behind an inspection VPC with \textbf{AWS Network Firewall} (Suricata rules) replacing NACL/SG controls; split TGW route tables by traffic type}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Karrot Pay (Daangn Pay)}{Jun. 2023 -- Aug. 2023}
+      {DevOps Engineer Intern, Infrastructure Group}{Seoul, South Korea}
+      \resumeItemListStart
+        \resumeItem{Refactored the internal deployment tool that integrates commits, container images, Jira tickets, and Slack notifications; built its UI (Go, React)}
+        \resumeItem{Designed and ran load tests for service launches; migrated GitHub Actions runners from Amazon Linux to Ubuntu 22.04}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Picky}{Mar. 2022 -- Sep. 2022}
+      {Software Engineer Intern, Dev Team}{Seoul, South Korea}
+      \resumeItemListStart
+        \resumeItem{Split a monolithic backend into microservices and migrated from EC2 to \textbf{AWS ECS + Fargate}, cutting deployment downtime from $\sim$1 hour to 5 minutes (\textbf{90\% reduction}); built CI/CD pipelines and IaC (GitHub Actions, Terraform)}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------EDUCATION-----------
+\section{EDUCATION}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Gachon University}{Mar. 2019 -- Feb. 2025}
+      {B.S. in Software Engineering \hspace{4pt} GPA 3.87/4.5}{Seongnam, South Korea}
+          \resumeItemListStart
+        \resumeItem{\textbf{Full merit scholarship} for a 4.5/4.5 GPA (Fall 2022); selected for a sponsored 2-month study program in Irvine, CA}
+        \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------SKILLS-----------
+\section{SKILLS \& CERTIFICATIONS}
+ \begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+     \textbf{Infrastructure} {: AWS, Kubernetes (EKS), Istio, Karpenter, Terraform, Helm, ArgoCD, Prometheus, Mimir, Grafana}\vspace{0pt} \\
+     \textbf{Programming} {: Go, Python, TypeScript (React, Next.js)}\vspace{0pt} \\
+     \textbf{Certifications} {: \href{https://www.credly.com/badges/07d26a81-9b76-41fa-b6ad-bcddea184b3c}{\myuline{\textbf{Kubestronaut}}} $|$ \href{https://www.credly.com/badges/679d14ab-e575-49ed-b158-fda057c9a9cf}{\myuline{Terraform Associate}} $|$ \href{https://www.credly.com/badges/c5bfe72a-461b-47e6-a0e1-3934968f717d}{\myuline{AWS Solutions Architect -- Associate}}}\vspace{0pt} \\
+     \textbf{Languages} {: Korean (native), English (fluent -- 5 years in the U.S.), Japanese (limited working proficiency)}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}
