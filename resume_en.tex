@@ -15,6 +15,7 @@
 \usepackage{verbatim}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Yany Choi - Resume}, pdfauthor={Yany Choi}}
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
 \usepackage{tabularx}
@@ -41,10 +42,7 @@
 \usepackage[normalem]{ulem}
 \renewcommand{\ULdepth}{1.8pt}
 \contourlength{0.8pt}
-\newcommand{\myuline}[1]{%
-  \uline{\phantom{#1}}%
-  \llap{\contour{white}{#1}}%
-}
+\newcommand{\myuline}[1]{\uline{#1}}
 
 
 % custom font: helvetica-style
@@ -195,8 +193,7 @@
       {Gachon University}{Mar. 2019 -- Feb. 2025}
       {B.S. in Software Engineering \hspace{4pt} GPA 3.87/4.5}{Seongnam, South Korea}
           \resumeItemListStart
-        \resumeItem{\textbf{Full merit scholarship} for a 4.5/4.5 GPA (Fall 2022)}
-        \resumeItem{Selected for a sponsored 2-month study program at \textbf{PeopleSpace} in Irvine, CA}
+        \resumeItem{\textbf{Full merit scholarship} for a 4.5/4.5 GPA (Fall 2022); sponsored 2-month study program at \textbf{PeopleSpace}, Irvine, CA}
         \resumeItemListEnd
   \resumeSubHeadingListEnd
 
@@ -206,6 +203,7 @@
  \begin{itemize}[leftmargin=0in, label={}]
     \small{\item{
      \textbf{Infrastructure} {: AWS, Kubernetes (EKS), Istio, Karpenter, Terraform, Helm, ArgoCD, Prometheus, Mimir, Grafana}\vspace{0pt} \\
+     \textbf{Networking} {: Transit Gateway, Cloud WAN, AWS Network Firewall, HAProxy, Cilium, eBPF}\vspace{0pt} \\
      \textbf{Programming} {: Go, Python, TypeScript (React, Next.js)}\vspace{0pt} \\
      \textbf{Certifications} {: \href{https://www.credly.com/badges/07d26a81-9b76-41fa-b6ad-bcddea184b3c}{\myuline{\textbf{Kubestronaut}}} $|$ \href{https://www.credly.com/badges/679d14ab-e575-49ed-b158-fda057c9a9cf}{\myuline{Terraform Associate}} $|$ \href{https://www.credly.com/badges/c5bfe72a-461b-47e6-a0e1-3934968f717d}{\myuline{AWS Solutions Architect -- Associate}}}\vspace{0pt} \\
      \textbf{Languages} {: Korean (native), English (fluent -- 5 years in the U.S.)}

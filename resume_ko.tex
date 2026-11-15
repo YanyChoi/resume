@@ -15,6 +15,7 @@
 \usepackage{verbatim}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={최용환 이력서}, pdfauthor={최용환 (Yany Choi)}}
 \usepackage{fancyhdr}
 \usepackage{tabularx}
 
@@ -45,10 +46,7 @@
 \usepackage[normalem]{ulem}
 \renewcommand{\ULdepth}{1.8pt}
 \contourlength{0.8pt}
-\newcommand{\myuline}[1]{%
-  \uline{\phantom{#1}}%
-  \llap{\contour{white}{#1}}%
-}
+\newcommand{\myuline}[1]{\uline{#1}}
 
 
 % base font of the document is sans serif (TeX Gyre Heros, set above)
@@ -208,6 +206,7 @@
  \begin{itemize}[leftmargin=0in, label={}]
     \small{\item{
      \textbf{인프라} {: AWS, Kubernetes (EKS), Istio, Karpenter, Terraform, Helm, ArgoCD, Prometheus, Mimir, Grafana}\vspace{0pt} \\
+     \textbf{네트워크} {: Transit Gateway, Cloud WAN, AWS Network Firewall, HAProxy, Cilium, eBPF}\vspace{0pt} \\
      \textbf{프로그래밍} {: Go, Python, TypeScript (React, Next.js)}\vspace{0pt} \\
      \textbf{자격증} {: \href{https://www.credly.com/badges/07d26a81-9b76-41fa-b6ad-bcddea184b3c}{\myuline{\textbf{Kubestronaut}}} $|$ \href{https://www.credly.com/badges/679d14ab-e575-49ed-b158-fda057c9a9cf}{\myuline{Terraform Associate}} $|$ \href{https://www.credly.com/badges/c5bfe72a-461b-47e6-a0e1-3934968f717d}{\myuline{AWS Solutions Architect -- Associate}}}\vspace{0pt} \\
      \textbf{어학} {: 한국어(모국어), 영어(유창, 미국 5년 거주)}
