@@ -135,7 +135,8 @@
 
 %----------HEADING----------
 \begin{center}
-    \textbf{\Huge 최용환} \\ \vspace{5pt}
+    \textbf{\Huge 최용환} \\ \vspace{3pt}
+    {\large\color{dark-grey} Site Reliability Engineer \,$\cdot$\, 클라우드 네트워킹 \& 안정성} \\ \vspace{5pt}
     \small \Mobilefone\ \texttt{(+82) 10-9465-9818} \hspace{1pt} $|$
     \hspace{1pt} \Letter\ \texttt{yhc000818@gmail.com}
     \\ \vspace{2pt}
@@ -153,10 +154,13 @@
       {당근(Karrot)}{2025.06 -- 현재}
       {Site Reliability Engineer, SRE팀}{서울}
       \resumeItemListStart
-        \resumeItem{리전 단위 트래픽 차단을 자동화하는 \textbf{전사 서비스 점검 모드 도구} 구축, \textbf{차단 적용 소요 시간을 약 30분에서 5분으로 단축(83\%)}. \textbf{4개 리전}의 반기별 DB 업그레이드와 리전 전체 철수 작업에 활용}
-        \resumeItem{JWT 서명 키 접근 통제 강화를 위해 \textbf{AWS CloudHSM} 도입(KMS와 Active/Standby 구성), \textbf{일 6,500만 건}의 서명 요청 기준 KMS 단독 구성 대비 \textbf{연간 약 \$80,000 절감}. 부하 테스트로 검증을 마치고 프로덕션에서 운영 중}
-        \resumeItem{사내 플랫폼에 \textbf{셀프서비스 클라우드 리소스 API와 콘솔 UI} 구축: 보호/CDN 규칙을 포함한 S3 오브젝트 관리, IAM 관리형 Role 프로비저닝, DynamoDB/KMS 관리 도구}
-        \resumeItem{사내 \textbf{eBPF} DaemonSet을 확장해 L3 트래픽 메트릭(TCP 추적, 존/프로바이더 레이블, recording rule)을 수집, \textbf{AZ 간 트래픽 비용 가시성} 확보}
+        \resumeItem{사내 옵저버빌리티 플랫폼에 네트워크 경로 분석 도구 \textbf{Cloud Reachability} 구축: VPC 라우팅·TGW·Cloud WAN·\textbf{Network Firewall} 규칙 기반 L3/L4 경로와 CloudFront·NLB·HAProxy 규칙 기반 L7 라우팅 판정}
+        \resumeItem{HAProxy와 Istio 사이의 5xx·gRPC 타임아웃 원인을 \textbf{NLB 4-tuple 충돌}로 규명, 재현 후 \textbf{KR/JP/CA 클러스터} 전반에 수정 적용하고 해당 구간에 \textbf{99.9999\% SLO} 수립}
+        \resumeItem{리전 단위 트래픽 차단을 자동화하는 \textbf{서비스 점검 모드 도구} 구축(\textbf{약 30분에서 5분, 83\% 단축}), \textbf{4개 리전} DB 업그레이드에 활용}
+        \resumeItem{JWT 서명 키 관리에 \textbf{AWS CloudHSM} 도입, \textbf{일 6,500만 건} 기준 KMS 단독 대비 \textbf{연간 약 \$80,000 절감}}
+        \resumeItem{개인 계정 로그인을 차단하는 \textbf{Claude Code/Codex 정책 에이전트} 개발, 워크스테이션 AMI에 기본 탑재}
+        \resumeItem{온프레미스 GPU 서버를 EKS에 편입하기 위해 Cilium 기반 \textbf{EKS Hybrid Nodes} 구성(PoC)}
+        \resumeItem{\textbf{셀프서비스 클라우드 리소스 API와 UI} 구축: S3 오브젝트 관리, IAM 관리형 Role, DynamoDB/KMS}
       \resumeItemListEnd
 
     \resumeSubheading
@@ -174,7 +178,6 @@
       {DevOps Engineer 인턴, 인프라실}{서울}
       \resumeItemListStart
         \resumeItem{커밋·컨테이너 이미지·Jira 티켓·Slack 알림을 통합하는 사내 배포 도구 리팩토링 및 UI 개발(Go, React)}
-        \resumeItem{서비스 출시에 대비한 부하 테스트 설계 및 수행, GitHub Actions 러너를 Amazon Linux에서 Ubuntu 22.04로 마이그레이션}
       \resumeItemListEnd
 
     \resumeSubheading

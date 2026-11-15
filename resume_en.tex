@@ -134,7 +134,8 @@
 
 %----------HEADING----------
 \begin{center}
-    \textbf{\Huge Yany Choi} \\ \vspace{5pt}
+    \textbf{\Huge Yany Choi} \\ \vspace{3pt}
+    {\large\color{dark-grey} Site Reliability Engineer \,$\cdot$\, Cloud Networking \& Reliability} \\ \vspace{5pt}
     \small \Mobilefone\ \texttt{(+82) 10-9465-9818} \hspace{1pt} $|$
     \hspace{1pt} \Letter\ \texttt{yhc000818@gmail.com} \hspace{1pt} $|$
     \hspace{1pt} \texttt{\href{https://github.com/YanyChoi}{\myuline{github.com/YanyChoi}}} \hspace{1pt} $|$
@@ -151,10 +152,13 @@
       {Karrot (Daangn)}{Jun. 2025 -- Present}
       {Site Reliability Engineer, SRE Team}{Seoul, South Korea}
       \resumeItemListStart
-        \resumeItem{Built a \textbf{service-wide maintenance-mode tool} automating regional traffic blocking, \textbf{cutting block activation time from $\sim$30 to 5 minutes (83\%)}; used across \textbf{4 regions} for semiannual DB upgrades and a full-region decommission}
-        \resumeItem{Implemented \textbf{AWS CloudHSM} (Active/Standby with KMS) to harden JWT signing-key access control; \textbf{$\sim$\$80,000/year cheaper} than KMS-only at \textbf{65M signing requests/day}; load-tested and now running in production}
-        \resumeItem{Built \textbf{self-service cloud-resource APIs and console UI} on the internal platform: S3 object management with protection/CDN rules, IAM managed-role provisioning, DynamoDB/KMS tooling}
-        \resumeItem{Extended an internal \textbf{eBPF} DaemonSet for L3 traffic metrics (TCP tracking, zone/provider labels, recording rules), enabling \textbf{cross-AZ traffic-cost visibility}}
+        \resumeItem{Built \textbf{Cloud Reachability}, a network path analyzer tracing L3/L4 paths (VPC routes, TGW, Cloud WAN, \textbf{Network Firewall} rules) and L7 routing (CloudFront, NLB, HAProxy rules)}
+        \resumeItem{Root-caused HAProxy-to-Istio 5xx and gRPC timeouts to \textbf{NLB 4-tuple collisions}; reproduced and fixed them across \textbf{KR/JP/CA clusters} and set a \textbf{99.9999\% SLO} for the path}
+        \resumeItem{Built a \textbf{maintenance-mode tool} for regional traffic blocking (\textbf{$\sim$30 to 5 min, 83\%}), used in \textbf{4 regions} for DB upgrades}
+        \resumeItem{Implemented \textbf{AWS CloudHSM} for JWT signing keys at \textbf{65M req/day}, \textbf{$\sim$\$80K/year cheaper} than KMS-only}
+        \resumeItem{Built a \textbf{Claude Code/Codex policy agent} blocking personal-account logins, baked into workstation AMIs}
+        \resumeItem{Set up \textbf{EKS Hybrid Nodes} with Cilium to bring on-prem GPU servers into EKS (PoC)}
+        \resumeItem{Built \textbf{self-service cloud-resource APIs and UI}: S3 object management, IAM managed roles, DynamoDB/KMS}
       \resumeItemListEnd
 
     \resumeSubheading
@@ -171,8 +175,7 @@
       {Karrot Pay (Daangn Pay)}{Jun. 2023 -- Aug. 2023}
       {DevOps Engineer Intern, Infrastructure Group}{Seoul, South Korea}
       \resumeItemListStart
-        \resumeItem{Refactored the internal deployment tool that integrates commits, container images, Jira tickets, and Slack notifications; built its UI (Go, React)}
-        \resumeItem{Designed and ran load tests for service launches; migrated GitHub Actions runners from Amazon Linux to Ubuntu 22.04}
+        \resumeItem{Refactored the internal deployment tool (commits, images, Jira, Slack) and built its UI (Go, React)}
       \resumeItemListEnd
 
     \resumeSubheading
